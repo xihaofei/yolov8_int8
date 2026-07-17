@@ -1,0 +1,2 @@
+# yolov8_int8
+借助TensorRT将yolov8对应的onnx转化为int8类型的engine
